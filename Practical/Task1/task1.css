@@ -1,0 +1,22 @@
+header{
+    text-align: center;
+    color: rgb(197, 42, 42);
+    font-style: italic;
+    border-radius: 20px;
+}
+main{
+    font-style: italic;
+    text-align: center;
+}
+body{
+    background-color: bisque;
+    border-radius: 30px;
+    box-shadow: 3px 3px 3px 4px grey;
+
+}
+.style{
+    border-radius: 20px;
+}
+footer{
+    text-align: center;
+}
